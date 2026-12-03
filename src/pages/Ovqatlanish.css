@@ -1,0 +1,202 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f3f6fb;
+    font-family:Segoe UI,sans-serif;
+}
+
+.foods-page{
+    max-width:1300px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h1{
+    font-size:45px;
+    color:#1c4735;
+}
+
+.title p{
+    color:#666;
+    margin-top:10px;
+    font-size:18px;
+}
+
+.foods-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.food-card{
+    background:white;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.food-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 45px rgba(0,0,0,.18);
+}
+
+.food-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.food-card:hover img{
+    transform:scale(1.08);
+}
+
+.food-info{
+    padding:22px;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.top h2{
+    font-size:28px;
+    color:#222;
+}
+
+.top span{
+    background:#fff3cd;
+    color:#ff9800;
+    padding:5px 12px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.food-info p{
+    margin:18px 0;
+    color:#666;
+}
+
+.food-info h3{
+    color:#134b30;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.food-info button{
+    width:100%;
+    border:none;
+    padding:15px;
+    border-radius:12px;
+    background:linear-gradient(90deg,#0e5528,#195730);
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.food-info button:hover{
+    background:linear-gradient(90deg,#14582d,#114926);
+    transform:scale(1.03);
+}
+/* Modal */
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-box{
+    width: 500px;
+    max-width: 90%;
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    animation: popup .3s ease;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-box img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.modal-box h2{
+    color:#134b30;
+    margin-bottom:15px;
+}
+
+.modal-box p{
+    text-align:left;
+    margin:12px 0;
+    color:#555;
+    line-height:1.6;
+}
+
+.modal-buttons{
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+}
+
+.modal-buttons button{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.confirm{
+    background:#198754;
+    color:#fff;
+}
+
+.confirm:hover{
+    background:#157347;
+}
+
+.cancel{
+    background:#dc3545;
+    color:#fff;
+}
+
+.cancel:hover{
+    background:#bb2d3b;
+}
+
+@keyframes popup{
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
